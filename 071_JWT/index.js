@@ -3,6 +3,8 @@ const connectDatabase = require("./config/db");
 
 const app = express();
 
+let databaseReady = false;
+let databasePromise = null;
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
